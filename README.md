@@ -1,54 +1,54 @@
-# Ochieng & Co Website
+# Ochieng & Co Ltd website
 
-A modern, responsive website for Ochieng & Co, built with Next.js, React, and Tailwind CSS. The website showcases property listings and company services with a beautiful, animated interface.
+Plain static website for **Ochieng & Co Ltd**, a UK holding company. Built for Cloudflare Pages (free plan): HTML, CSS, and a few small SVG assets. No framework, no build step, no JavaScript trackers, no external fonts.
 
-## Features
+## Local preview
 
-- Modern, responsive design
-- Animated gradient backgrounds
-- Property showcase
-- Service listings
-- Contact forms
-- Dark/Light mode support
+Serve the repository root (the output directory) with any static file server:
 
-## Tech Stack
+```bash
+# Python
+python3 -m http.server 8080
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- Radix UI
-- Lucide Icons
+# Node (if preferred)
+npx --yes serve -l 8080 .
+```
 
-## Getting Started
+Open [http://localhost:8080](http://localhost:8080).
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/alphieoch/ochieng-and-co-website.git
-   cd ochieng-and-co-website
-   ```
+## Cloudflare Pages deploy
 
-2. Install dependencies:
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
+| Setting | Value |
+| --- | --- |
+| Framework preset | None |
+| Build command | *(leave empty / none)* |
+| Build output directory | `/` (repository root) |
+| Root directory | `/` (default) |
 
-3. Run the development server:
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
+### Via Cloudflare dashboard
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+1. Log in to [Cloudflare Dashboard](https://dash.cloudflare.com/) → **Workers & Pages** → **Create** → **Pages** → connect this GitHub repository.
+2. Set **Build command** to empty (no build).
+3. Set **Build output directory** to `/` (or `.` / leave as the project root, depending on the UI).
+4. Deploy. Cloudflare will publish the static files as-is and honour `_headers`.
 
-## Contributing
+### Via Wrangler (optional)
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+```bash
+npx wrangler pages deploy . --project-name=ochieng-and-co
+```
 
-## License
+No build command is required. Upload the repository root.
 
-MIT License - see LICENSE file for details
+## Site contents
+
+- `index.html` — home page
+- `404.html` — custom not-found page
+- `styles.css` — styles
+- `favicon.svg` / `og.svg` — wordmark favicon and Open Graph image
+- `robots.txt`, `sitemap.xml` — crawl hints
+- `_headers` — security headers for Cloudflare Pages (HSTS, CSP, Referrer-Policy, X-Content-Type-Options, and related)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
