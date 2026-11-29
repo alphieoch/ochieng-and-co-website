@@ -1,54 +1,32 @@
-# Ochieng & Co Website
+# Ochieng & Co
 
-A modern, responsive website for Ochieng & Co, built with Next.js, React, and Tailwind CSS. The website showcases property listings and company services with a beautiful, animated interface.
+[![Website](https://img.shields.io/badge/Website-ochiengandco.com-emerald)](https://ochiengandco.com)
+[![Status](https://img.shields.io/badge/Status-Private-blue)](#)
+[![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
 
-## Features
+**Ochieng & Co** is a privately held UK holding company behind Agora, SokoHut and Pendo.
 
-- Modern, responsive design
-- Animated gradient backgrounds
-- Property showcase
-- Service listings
-- Contact forms
-- Dark/Light mode support
+This repository holds documentation and licensing for the holding company brand. The live production website is served at [ochiengandco.com](https://ochiengandco.com) from [SokoOnline/OchiengCo_Web](https://github.com/SokoOnline/OchiengCo_Web).
 
-## Tech Stack
+---
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- Radix UI
-- Lucide Icons
+## 🏢 About
 
-## Getting Started
+Ochieng & Co sits behind a small family of products: **Agora** (jobs), **SokoHut** (marketplace) and **Pendo**. This repo is intentionally minimal on `main` — licence and README only — and is not the application source for the public site.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/alphieoch/ochieng-and-co-website.git
-   cd ochieng-and-co-website
-   ```
+---
 
-2. Install dependencies:
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
+## 🌐 Live Site
 
-3. Run the development server:
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
+| What | Where |
+| :--- | :--- |
+| **Production website** | [https://ochiengandco.com](https://ochiengandco.com) |
+| **Site source** | [SokoOnline/OchiengCo_Web](https://github.com/SokoOnline/OchiengCo_Web) |
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+---
 
-## Contributing
+## 📜 License
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+**All rights reserved © 2026 Ochieng & Co.**
 
-## License
-
-MIT License - see LICENSE file for details
+This repository and its contents are proprietary and confidential. See [LICENSE](LICENSE) for the full terms. No permission is granted to copy, modify, distribute, sublicense or otherwise use any part of it without prior written permission from Ochieng & Co.
