@@ -12,7 +12,7 @@ This repository holds documentation and licensing for the holding company brand.
 
 ## 🏢 About
 
-Ochieng & Co sits behind a small family of products: **Agora** (jobs), **SokoHut** (marketplace) and **Pendo**. This repo is intentionally minimal on `main` — licence and README only — and is not the application source for the public site.
+Ochieng & Co sits behind a small family of products: **Agora** (jobs), **SokoHut** (a UK-first property platform) and **Pendo**. This repo is intentionally minimal on `main` — licence and README only — and is not the application source for the public site.
 
 ---
 
