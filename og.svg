@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Ochieng &amp; Co Ltd">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a2b"/>
+      <stop offset="55%" stop-color="#12304a"/>
+      <stop offset="100%" stop-color="#0d2137"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="220" fill="#0f6e56" fill-opacity="0.22"/>
+  <circle cx="160" cy="520" r="180" fill="#486581" fill-opacity="0.28"/>
+  <rect x="96" y="210" width="72" height="72" rx="4" fill="#f4f7f5"/>
+  <text x="132" y="257" text-anchor="middle" fill="#0d2137" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700">O&amp;C</text>
+  <text x="196" y="262" fill="#f4f7f5" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="600">Ochieng &amp; Co Ltd</text>
+  <text x="96" y="360" fill="#b8cddb" font-family="Georgia, 'Times New Roman', serif" font-size="36">A UK holding company</text>
+  <text x="96" y="420" fill="#8fa6b8" font-family="Segoe UI, system-ui, sans-serif" font-size="28">Builds and runs digital and consumer businesses</text>
+</svg>
